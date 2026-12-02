@@ -85,7 +85,7 @@ public class OSCClient : MonoBehaviour
     private byte[] ToOSCString(string str)
     {
         byte[] strBytes = Encoding.UTF8.GetBytes(str); // String to UTF-8 bytes
-        int padding = 4 - ((strBytes.Length + 1) % 4); // How many bytes do we need to add to make the number of bits a multiple of 32
+        int padding = (4 - ((strBytes.Length + 1) % 4)) % 4; // How many bytes do we need to add to make the number of bits a multiple of 32
         byte[] bytes = new byte[strBytes.Length + 1 + padding];
         strBytes.CopyTo(bytes, 0);// Copy string bytes to bytes array
         // Add null bytes to pad strBytes to make it's length in bits a multiple of 32
