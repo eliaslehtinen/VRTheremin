@@ -19,6 +19,7 @@ public class OSCClient : MonoBehaviour
     {
         // Create UDP client for sending packets
         udpClient = new UdpClient(hostname, port);
+        Debug.Log("OSCClient connected to " + hostname + ":" + port);
     }
 
     // Update is called once per frame
@@ -44,9 +45,11 @@ public class OSCClient : MonoBehaviour
         for (int i = 0; i < arguments.Length; i++)
         {
             // Add type tag to type tag string
-            typeTag += "f"; // 'f' means a float type argument
+            typeTag += "f"; // 'd' means a 32 bit float type argument
             // Add float bytes to argumentBytes
-            BitConverter.GetBytes(arguments[i]).CopyTo(argumentBytes, i * 4); // Copy first 4 bytes to [0,1,2,3] and the next to [4,5,6,7] ...
+            byte[] b = BitConverter.GetBytes(arguments[i]);
+            if (BitConverter.IsLittleEndian) Array.Reverse(b);
+            b.CopyTo(argumentBytes, i * 4); // Copy first 4 bytes to [0,1,2,3] and the next to [4,5,6,7] ...
         }
 
         // Pad Type Tag String with null
@@ -59,6 +62,7 @@ public class OSCClient : MonoBehaviour
 
         // Send message
         SendOSCMessage(oscAddress, content);
+        //Debug.Log("Sent: " + oscAddress + " " + content.ToString());
     }
 
     private void SendOSCMessage(string oscAddress, byte[] content)
@@ -81,8 +85,8 @@ public class OSCClient : MonoBehaviour
     private byte[] ToOSCString(string str)
     {
         byte[] strBytes = Encoding.UTF8.GetBytes(str); // String to UTF-8 bytes
-        int padding = 4 - (strBytes.Length % 4); // How many bytes do we need to add to make the number of bits a multiple of 32
-        byte[] bytes = new byte[strBytes.Length + padding];
+        int padding = 4 - ((strBytes.Length + 1) % 4); // How many bytes do we need to add to make the number of bits a multiple of 32
+        byte[] bytes = new byte[strBytes.Length + 1 + padding];
         strBytes.CopyTo(bytes, 0);// Copy string bytes to bytes array
         // Add null bytes to pad strBytes to make it's length in bits a multiple of 32
         for (int i = strBytes.Length; i < bytes.Length; i++)
