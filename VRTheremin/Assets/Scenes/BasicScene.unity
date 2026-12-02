@@ -145,13 +145,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 177214844}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.23786052, y: 0.60243636, z: -0.7366501, w: 0.19452356}
+  m_LocalRotation: {x: 0.014170787, y: 0.5021523, z: -0.80755275, w: 0.30903202}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 101.44699, y: 144.20999, z: 0}
+  m_LocalEulerAnglesHint: {x: 124.936005, y: 210.132, z: 57.856003}
 --- !u!114 &177214846
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -710,6 +710,14 @@ PrefabInstance:
     - target: {fileID: 5171866760493046189, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5590828231029744866, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: port
+      value: 4646
+      objectReference: {fileID: 0}
+    - target: {fileID: 5590828231029744866, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: hostname
+      value: localhost
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

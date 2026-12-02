@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5171866760493046189}
+  - component: {fileID: 5590828231029744866}
   m_Layer: 0
   m_Name: Theremin
   m_TagString: Untagged
@@ -35,6 +36,20 @@ Transform:
   - {fileID: 4184369701231445140}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 270, z: 0}
+--- !u!114 &5590828231029744866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 673846833708417583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5699a5940062f2f4088e7c4e1a46f17e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OSCClient
+  port: 0
+  hostname: 
 --- !u!1 &941568036681955317
 GameObject:
   m_ObjectHideFlags: 0
