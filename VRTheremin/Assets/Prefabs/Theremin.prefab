@@ -29,10 +29,10 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 5379423515968259941}
+  - {fileID: 8825518086905542892}
   - {fileID: 4234005147380992059}
   - {fileID: 4184369701231445140}
-  - {fileID: 8825518086905542892}
-  - {fileID: 5379423515968259941}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 270, z: 0}
 --- !u!1 &941568036681955317
