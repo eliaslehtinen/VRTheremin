@@ -40,8 +40,8 @@ public class Theremin : MonoBehaviour
         //Debug.Log("Pitch distance: " + pitchDistance);
         if (thereminIsOn)
         {
-            oscClient.SendOSCMessage("/theremin/volume/distance", new float[1] { volumeDistance }); // Send distance to volume antenna
-            oscClient.SendOSCMessage("/theremin/pitch/distance", new float[1] { pitchDistance }); // Send distance to pitch antenna
+            oscClient.SendOSCMessage("/theremin/volume/distance", new OSCArgument(volumeDistance)); // Send distance to volume antenna
+            oscClient.SendOSCMessage("/theremin/pitch/distance", new OSCArgument(pitchDistance)); // Send distance to pitch antenna
         }
     }
 
