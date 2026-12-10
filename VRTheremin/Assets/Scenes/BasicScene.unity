@@ -661,6 +661,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Theremin
       objectReference: {fileID: 0}
+    - target: {fileID: 1001044706267858052, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
     - target: {fileID: 4752757022963096267, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
       propertyPath: leftHand
       value: 
@@ -717,10 +721,45 @@ PrefabInstance:
       propertyPath: hostname
       value: 127.0.0.1
       objectReference: {fileID: 0}
+    - target: {fileID: 8968540435141731545, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8968540435141731545, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8968540435141731545, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8968540435141731545, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: Theremin, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8968540435141731545, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      propertyPath: m_OnValueChange.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_FloatArgument
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7190789282240654999, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 5268840990734632257, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3308534471897787406, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4698968330520779310, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3152545025430180431, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 8a766490c85209049a759bcfd90dc4ed, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

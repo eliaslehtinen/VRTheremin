@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ -1886.0, 293.0, 1452.0, 921.0 ],
+		"rect" : [ -1886.0, 293.0, 1852.0, 921.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -40,13 +40,77 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-71",
+					"linecount" : 2,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1271.0, 357.024391174316406, 112.0, 34.0 ],
+					"text" : "Start with autotune strength at 0"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-68",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1343.0, 934.292689323425293, 102.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1232.0, 388.707326173782349, 102.0, 20.0 ],
+					"text" : "Autotuned signal"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-65",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1023.0, 934.292689323425293, 85.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 915.5, 388.707326173782349, 85.0, 20.0 ],
+					"text" : "Original signal"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-63",
+					"maxclass" : "spectroscope~",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1343.0, 822.341468095779419, 300.0, 100.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 1133.0, 280.000005960464478, 300.0, 100.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-2",
+					"maxclass" : "spectroscope~",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1023.0, 822.341468095779419, 300.0, 100.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 808.0, 280.000005960464478, 300.0, 100.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-77",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1298.0, 393.048774003982544, 83.0, 22.0 ],
-					"text" : "loadmess 100"
+					"patching_rect" : [ 1298.0, 393.048774003982544, 70.0, 22.0 ],
+					"text" : "loadmess 0"
 				}
 
 			}
@@ -355,7 +419,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1060.975635051727295, 172.82925820350647, 152.0, 103.0 ],
+					"patching_rect" : [ 1060.975635051727295, 172.82925820350647, 157.0, 103.0 ],
 					"text" : "[notebase <number 0-11>] sets that note as the note 0 (So if we have selected the major scale and send the message \"notebase 4\", autotune applies to the notes of E major"
 				}
 
@@ -717,7 +781,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "signal", "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 615.853673219680786, 504.024386405944824, 22.0, 140.0 ],
+					"patching_rect" : [ 615.853673219680786, 492.585363149642944, 22.0, 140.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 90.0, 47.56097674369812, 22.0, 140.0 ]
 				}
@@ -1035,7 +1099,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 41.0, 70.0, 458.0, 25.0 ],
-					"text" : "/theremin/pitch/distance 0.282"
+					"text" : "/theremin/pitch/distance 0.661698"
 				}
 
 			}
@@ -1406,7 +1470,7 @@
 					"outlettype" : [ "signal", "signal", "signal", "signal", "list" ],
 					"patching_rect" : [ 615.853673219680786, 382.073163986206055, 61.0, 22.0 ],
 					"saved_object_attributes" : 					{
-						"enablednotes" : [ 0, 2, 4, 5, 7, 9, 11 ],
+						"enablednotes" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 ],
 						"notebase" : 0,
 						"notelist" : [ 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100 ],
 						"pitchdetection" : 1,
@@ -1546,9 +1610,18 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-2", 0 ],
+					"midpoints" : [ 525.353670835494995, 315.0, 600.0, 315.0, 600.0, 789.0, 1032.5, 789.0 ],
+					"order" : 0,
+					"source" : [ "obj-19", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-3", 0 ],
 					"midpoints" : [ 525.353670835494995, 322.268289804458618, 625.353673219680786, 322.268289804458618 ],
-					"order" : 1,
+					"order" : 2,
 					"source" : [ "obj-19", 0 ]
 				}
 
@@ -1557,7 +1630,7 @@
 				"patchline" : 				{
 					"destination" : [ "obj-83", 0 ],
 					"midpoints" : [ 525.353670835494995, 322.268289804458618, 600.951228380203247, 322.268289804458618, 600.951228380203247, 790.268289804458618, 726.573187828063965, 790.268289804458618 ],
-					"order" : 0,
+					"order" : 1,
 					"source" : [ "obj-19", 0 ]
 				}
 
@@ -1638,7 +1711,16 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-29", 0 ],
-					"order" : 1,
+					"order" : 2,
+					"source" : [ "obj-3", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-63", 0 ],
+					"midpoints" : [ 625.353673219680786, 489.0, 708.0, 489.0, 708.0, 600.0, 708.0, 600.0, 708.0, 764.0, 1352.5, 764.0 ],
+					"order" : 0,
 					"source" : [ "obj-3", 0 ]
 				}
 
@@ -1646,8 +1728,8 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-82", 0 ],
-					"midpoints" : [ 625.353673219680786, 490.268289804458618, 708.951228380203247, 490.268289804458618, 708.951228380203247, 785.268289804458618, 866.81709361076355, 785.268289804458618 ],
-					"order" : 0,
+					"midpoints" : [ 625.353673219680786, 490.268289804458618, 708.951228380203247, 490.268289804458618, 708.951228380203247, 763.268289804458618, 866.81709361076355, 763.268289804458618 ],
+					"order" : 1,
 					"source" : [ "obj-3", 0 ]
 				}
 
@@ -1656,7 +1738,7 @@
 				"patchline" : 				{
 					"destination" : [ "obj-97", 0 ],
 					"midpoints" : [ 625.353673219680786, 490.268289804458618, 381.451228380203247, 490.268289804458618 ],
-					"order" : 2,
+					"order" : 3,
 					"source" : [ "obj-3", 0 ]
 				}
 
