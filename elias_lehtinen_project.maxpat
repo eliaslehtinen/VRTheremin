@@ -45,7 +45,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1271.0, 357.024391174316406, 112.0, 34.0 ],
+					"patching_rect" : [ 1272.0, 318.0, 112.0, 34.0 ],
 					"text" : "Start with autotune strength at 0"
 				}
 
@@ -109,7 +109,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1298.0, 393.048774003982544, 70.0, 22.0 ],
+					"patching_rect" : [ 1293.0, 357.024391174316406, 70.0, 22.0 ],
 					"text" : "loadmess 0"
 				}
 
@@ -123,7 +123,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "", "bang" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 1391.73173999786377, 433.048774003982544, 50.0, 22.0 ]
+					"patching_rect" : [ 1392.0, 398.487806797027588, 50.0, 22.0 ]
 				}
 
 			}
@@ -133,7 +133,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1498.0, 427.780481815338135, 159.512197971343994, 20.0 ],
+					"patching_rect" : [ 1450.0, 399.487806797027588, 159.512197971343994, 20.0 ],
 					"text" : "How much autotune 0 - 100"
 				}
 
@@ -312,7 +312,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1391.73173999786377, 398.487806797027588, 155.0, 22.0 ],
+					"patching_rect" : [ 1392.0, 433.048774003982544, 155.0, 22.0 ],
 					"text" : "prepend correction_amount"
 				}
 
@@ -1099,7 +1099,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 41.0, 70.0, 458.0, 25.0 ],
-					"text" : "/theremin/pitch/distance 0.661698"
+					"text" : "/theremin/power 0"
 				}
 
 			}
@@ -1470,7 +1470,7 @@
 					"outlettype" : [ "signal", "signal", "signal", "signal", "list" ],
 					"patching_rect" : [ 615.853673219680786, 382.073163986206055, 61.0, 22.0 ],
 					"saved_object_attributes" : 					{
-						"enablednotes" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 ],
+						"enablednotes" : [ 0, 2, 4, 5, 7, 9, 11 ],
 						"notebase" : 0,
 						"notelist" : [ 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100 ],
 						"pitchdetection" : 1,
@@ -1513,7 +1513,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-117", 0 ],
+					"destination" : [ "obj-76", 0 ],
 					"source" : [ "obj-110", 0 ]
 				}
 
@@ -1548,7 +1548,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-76", 0 ],
+					"destination" : [ "obj-119", 0 ],
 					"source" : [ "obj-117", 0 ]
 				}
 
@@ -2022,7 +2022,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-119", 0 ],
+					"destination" : [ "obj-117", 0 ],
 					"source" : [ "obj-76", 0 ]
 				}
 
@@ -2030,7 +2030,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-76", 0 ],
-					"midpoints" : [ 1307.5, 429.0, 1386.0, 429.0, 1386.0, 429.0, 1401.23173999786377, 429.0 ],
+					"midpoints" : [ 1302.5, 389.0, 1401.5, 389.0 ],
 					"source" : [ "obj-77", 0 ]
 				}
 
