@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://xvxo8v86slkq"]
+
+[ext_resource type="Texture2D" uid="uid://cvr7kd8xk2i8b" path="res://addons/godot-prototype-texture/PNG/checker_512x512/checker_black_512x512.png" id="1_g2tbl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w7w2x"]
+size = Vector3(2, 10, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oq5cr"]
+albedo_texture = ExtResource("1_g2tbl")
+uv1_scale = Vector3(3, 10, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w7w2x"]
+material = SubResource("StandardMaterial3D_oq5cr")
+size = Vector3(2, 10, 2)
+
+[node name="Box" type="StaticBody3D" unique_id=366351218]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=16660185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+shape = SubResource("BoxShape3D_w7w2x")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1293161636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+mesh = SubResource("BoxMesh_w7w2x")

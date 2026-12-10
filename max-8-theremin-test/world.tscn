@@ -1,0 +1,231 @@
+[gd_scene format=3 uid="uid://dwjudf3244bxf"]
+
+[ext_resource type="Script" uid="uid://5ai1jghbg172" path="res://world.gd" id="1_gbfbk"]
+[ext_resource type="Script" uid="uid://w8v0v76wc4r2" path="res://addons/godOSC/scripts/OSCServer.gd" id="3_tlwt5"]
+[ext_resource type="Script" uid="uid://xi7uy8bnjk3a" path="res://addons/godOSC/scripts/OSCClient.gd" id="9_ioo17"]
+
+[node name="World" type="Node" unique_id=274270915]
+script = ExtResource("1_gbfbk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1530626169]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.28485027, 0.28485027, 0.28485027, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2029543987]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1510060546]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="Volume" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1526026518]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/Volume" unique_id=126372584]
+layout_mode = 2
+text = "Volume"
+horizontal_alignment = 1
+
+[node name="VSlider" type="VSlider" parent="MarginContainer/HBoxContainer/Volume" unique_id=1341093032]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 3
+max_value = 1.0
+step = 0.001
+
+[node name="SliderValue" type="Label" parent="MarginContainer/HBoxContainer/Volume" unique_id=1954395224]
+layout_mode = 2
+text = "0.00"
+horizontal_alignment = 1
+
+[node name="Result" type="Label" parent="MarginContainer/HBoxContainer/Volume" unique_id=1212782956]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Pitch" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1990699045]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/Pitch" unique_id=1608254839]
+layout_mode = 2
+text = "Pitch"
+horizontal_alignment = 1
+
+[node name="VSlider" type="VSlider" parent="MarginContainer/HBoxContainer/Pitch" unique_id=1567139102]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 3
+max_value = 1.0
+step = 0.001
+
+[node name="SliderValue" type="Label" parent="MarginContainer/HBoxContainer/Pitch" unique_id=1433796453]
+layout_mode = 2
+text = "0.00"
+horizontal_alignment = 1
+
+[node name="Result" type="Label" parent="MarginContainer/HBoxContainer/Pitch" unique_id=1760589579]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1007505036]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="PowerButton" type="Button" parent="MarginContainer/HBoxContainer/Buttons" unique_id=1908129063]
+layout_mode = 2
+text = "On / Off"
+
+[node name="Note" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1593656066]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/Note" unique_id=1941972943]
+layout_mode = 2
+text = "Note"
+horizontal_alignment = 1
+
+[node name="VSlider" type="VSlider" parent="MarginContainer/HBoxContainer/Note" unique_id=1103243463]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 3
+min_value = -9.0
+max_value = 27.0
+tick_count = 36
+ticks_position = 3
+
+[node name="SliderValue" type="Label" parent="MarginContainer/HBoxContainer/Note" unique_id=318645724]
+layout_mode = 2
+text = "0.00"
+horizontal_alignment = 1
+
+[node name="Result" type="Label" parent="MarginContainer/HBoxContainer/Note" unique_id=988401809]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Autotune" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1208429985]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/Autotune" unique_id=1209875104]
+layout_mode = 2
+text = "Autotune"
+horizontal_alignment = 1
+
+[node name="AutotuneSlider" type="VSlider" parent="MarginContainer/HBoxContainer/Autotune" unique_id=2099425758]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_vertical = 3
+max_value = 255.0
+value = 255.0
+rounded = true
+
+[node name="AutotuneValue" type="Label" parent="MarginContainer/HBoxContainer/Autotune" unique_id=1321028030]
+layout_mode = 2
+text = "255"
+horizontal_alignment = 1
+
+[node name="AutotuneValue2" type="Label" parent="MarginContainer/HBoxContainer/Autotune" unique_id=249527171]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="AutotuneScale" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=394422529]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/HBoxContainer/AutotuneScale" unique_id=990952269]
+layout_mode = 2
+text = "Scale
+(Major)"
+horizontal_alignment = 1
+
+[node name="ScaleSlider" type="VSlider" parent="MarginContainer/HBoxContainer/AutotuneScale" unique_id=821708715]
+custom_minimum_size = Vector2(80, 0)
+custom_maximum_size = Vector2(-1, 250)
+layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 3
+min_value = 1.0
+max_value = 12.0
+value = 1.0
+rounded = true
+tick_count = 12
+ticks_position = 3
+
+[node name="AutotuneScale" type="Label" parent="MarginContainer/HBoxContainer/AutotuneScale" unique_id=1509035445]
+layout_mode = 2
+text = "C Major"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/HBoxContainer/AutotuneScale" unique_id=1496302020]
+layout_mode = 2
+text = "
+
+Scale Type
+Chromatic/Diatonic"
+horizontal_alignment = 1
+
+[node name="ToggleChromaticScale" type="CheckButton" parent="MarginContainer/HBoxContainer/AutotuneScale" unique_id=1277572260]
+layout_mode = 2
+text = "Chromatic scale"
+
+[node name="MaximumFrequency" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=17214423]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MaximumFrequency" unique_id=1763937906]
+layout_mode = 2
+text = "Frequency Range"
+horizontal_alignment = 1
+
+[node name="MaxFrequencySlider" type="VSlider" parent="MarginContainer/HBoxContainer/MaximumFrequency" unique_id=489013203]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 1
+size_flags_vertical = 3
+min_value = 800.0
+max_value = 4000.0
+step = 0.001
+value = 2300.0
+
+[node name="SliderValue" type="Label" parent="MarginContainer/HBoxContainer/MaximumFrequency" unique_id=1254609382]
+layout_mode = 2
+text = "2300"
+horizontal_alignment = 1
+
+[node name="Result" type="Label" parent="MarginContainer/HBoxContainer/MaximumFrequency" unique_id=1471521999]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Debug" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1824906901]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+
+[node name="SmallestOffset" type="Label" parent="MarginContainer/HBoxContainer/Debug" unique_id=252161137]
+layout_mode = 2
+
+[node name="OSCClient" type="Node" parent="." unique_id=1332537003]
+script = ExtResource("9_ioo17")
+
+[node name="OSCServer" type="Node" parent="." unique_id=930898655]
+script = ExtResource("3_tlwt5")
+port = 4647
+timecode_as_unix = true
+
+[connection signal="pressed" from="MarginContainer/HBoxContainer/Buttons/PowerButton" to="." method="_on_power_button_pressed"]
+[connection signal="value_changed" from="MarginContainer/HBoxContainer/Autotune/AutotuneSlider" to="." method="_on_autotune_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/HBoxContainer/AutotuneScale/ScaleSlider" to="." method="_on_scale_slider_value_changed"]
+[connection signal="toggled" from="MarginContainer/HBoxContainer/AutotuneScale/ToggleChromaticScale" to="." method="_on_toggle_chromatic_scale_toggled"]
+[connection signal="value_changed" from="MarginContainer/HBoxContainer/MaximumFrequency/MaxFrequencySlider" to="." method="_on_max_frequency_slider_value_changed"]
+[connection signal="message_received" from="OSCServer" to="." method="_on_osc_server_message_received"]
