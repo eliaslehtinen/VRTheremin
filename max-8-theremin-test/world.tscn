@@ -206,13 +206,6 @@ horizontal_alignment = 1
 layout_mode = 2
 horizontal_alignment = 1
 
-[node name="Debug" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=1824906901]
-custom_minimum_size = Vector2(80, 0)
-layout_mode = 2
-
-[node name="SmallestOffset" type="Label" parent="MarginContainer/HBoxContainer/Debug" unique_id=252161137]
-layout_mode = 2
-
 [node name="OSCClient" type="Node" parent="." unique_id=1332537003]
 script = ExtResource("9_ioo17")
 
