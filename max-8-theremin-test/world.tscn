@@ -194,8 +194,9 @@ custom_minimum_size = Vector2(80, 0)
 layout_mode = 2
 size_flags_horizontal = 1
 size_flags_vertical = 3
-max_value = 255.0
-value = 100.0
+min_value = 800.0
+max_value = 4000.0
+value = 2300.0
 
 [node name="SliderValue" type="Label" parent="MarginContainer/HBoxContainer/MaximumFrequency" unique_id=1254609382]
 layout_mode = 2

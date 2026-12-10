@@ -58,7 +58,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1343.0, 934.292689323425293, 102.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1232.0, 388.707326173782349, 102.0, 20.0 ],
+					"presentation_rect" : [ 1150.0, 251.56097674369812, 102.0, 20.0 ],
 					"text" : "Autotuned signal"
 				}
 
@@ -71,7 +71,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 1023.0, 934.292689323425293, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 915.5, 388.707326173782349, 85.0, 20.0 ],
+					"presentation_rect" : [ 834.0, 251.56097674369812, 85.0, 20.0 ],
 					"text" : "Original signal"
 				}
 
@@ -85,7 +85,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 1343.0, 822.341468095779419, 300.0, 100.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1133.0, 280.000005960464478, 300.0, 100.0 ]
+					"presentation_rect" : [ 1051.0, 142.56097674369812, 300.0, 100.0 ]
 				}
 
 			}
@@ -98,7 +98,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 1023.0, 822.341468095779419, 300.0, 100.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 808.0, 280.000005960464478, 300.0, 100.0 ]
+					"presentation_rect" : [ 726.0, 142.56097674369812, 300.0, 100.0 ]
 				}
 
 			}
@@ -869,7 +869,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 870.731728076934814, 940.609762668609619, 102.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 665.219527721405029, 386.585375070571899, 102.0, 20.0 ],
+					"presentation_rect" : [ 583.0, 249.56097674369812, 102.0, 20.0 ],
 					"text" : "Autotuned signal"
 				}
 
@@ -882,7 +882,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 735.36587119102478, 940.609762668609619, 85.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 506.097573041915894, 386.585375070571899, 85.0, 20.0 ],
+					"presentation_rect" : [ 424.0, 249.56097674369812, 85.0, 20.0 ],
 					"text" : "Original signal"
 				}
 
@@ -895,7 +895,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 717.073187828063965, 804.024393558502197, 130.0, 130.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 487.804889678955078, 250.000005960464478, 130.0, 130.0 ]
+					"presentation_rect" : [ 406.0, 112.56097674369812, 130.0, 130.0 ]
 				}
 
 			}
@@ -907,7 +907,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 857.31709361076355, 804.024393558502197, 130.0, 130.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 651.219527721405029, 250.000005960464478, 130.0, 130.0 ]
+					"presentation_rect" : [ 569.0, 112.56097674369812, 130.0, 130.0 ]
 				}
 
 			}

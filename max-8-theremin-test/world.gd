@@ -10,7 +10,6 @@ extends Node
 @onready var corrected_pitch_label = $MarginContainer/HBoxContainer/Note/SliderValue
 @onready var note_label = $MarginContainer/HBoxContainer/Note/Result
 @onready var note_slider = $MarginContainer/HBoxContainer/Note/VSlider
-@onready var smallest_offset_label = $MarginContainer/HBoxContainer/Debug/SmallestOffset
 @onready var autotune_scale_label = $MarginContainer/HBoxContainer/AutotuneScale/AutotuneScale
 @onready var frequency_range_label = $MarginContainer/HBoxContainer/MaximumFrequency/SliderValue
 var powered_on = false
@@ -137,7 +136,6 @@ func _on_osc_server_message_received(address, value, _time):
 					closest_note = key
 			print("Success")
 			note_label.text = closest_note
-			smallest_offset_label.text = "Smallest offset: %.2f" % smallest_offset
 			
 			# Calculate note number from frequency:
 			var note_number = 12 * log(value/440)/log(2)
